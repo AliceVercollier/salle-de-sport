@@ -1,0 +1,13 @@
+# This is a boilerplate parameters config generated for pipeline 'data_split'
+# using Kedro 1.9.0.
+#
+# Documentation for this file format can be found in "Parameters"
+# Link: https://docs.kedro.org/en/1.9.0/configuration/parameters.html
+
+# Split aléatoire stratifié : 70 % train / 15 % val / 15 % test.
+# train + val (85 %) servent à la validation croisée.
+split:
+  cible: resilie
+  test_size: 0.15
+  val_size: 0.15
+  random_state: 42
