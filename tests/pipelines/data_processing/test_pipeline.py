@@ -1,5 +1,5 @@
 """
-Tests du nettoyage (pipeline 'data_processing').
+Tests du pipeline 'data_processing' : nettoyage des fichiers bruts.
 """
 
 import pandas as pd
@@ -27,6 +27,7 @@ def adherents():
             "age": [30, None, 45, 22, 22, 50],
             "club": ["Paris", "PARIS", "Lyon ", "lille", "lille", "  BORDEAUX  "],
             "abonnement": ["mensuel", "annuel", "etudiant", "mensuel", "mensuel", "annuel"],
+            "date_inscription": ["2025-01-01"] * 6,
         }
     )
 

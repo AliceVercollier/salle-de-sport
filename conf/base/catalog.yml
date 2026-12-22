@@ -28,3 +28,18 @@ adherents_a_scorer_clean:
 visites_clean:
   type: pandas.ParquetDataset
   filepath: data/02_intermediate/visites_clean.parquet
+
+
+# --- Features (pipeline data_processing) ---
+
+features_visites:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/features_visites.parquet
+
+historique_features:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/historique_features.parquet
+
+a_scorer_features:
+  type: pandas.ParquetDataset
+  filepath: data/04_feature/a_scorer_features.parquet
