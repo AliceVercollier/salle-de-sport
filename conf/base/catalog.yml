@@ -14,3 +14,17 @@ adherents_a_scorer:
 visites:
   type: pandas.CSVDataset
   filepath: data/01_raw/visites.csv 
+
+# --- Données nettoyées (pipeline data_processing) ---
+
+adherents_historique_clean:
+  type: pandas.ParquetDataset
+  filepath: data/02_intermediate/adherents_historique_clean.parquet
+
+adherents_a_scorer_clean:
+  type: pandas.ParquetDataset
+  filepath: data/02_intermediate/adherents_a_scorer_clean.parquet
+
+visites_clean:
+  type: pandas.ParquetDataset
+  filepath: data/02_intermediate/visites_clean.parquet
