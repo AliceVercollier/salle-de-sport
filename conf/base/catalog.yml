@@ -43,3 +43,18 @@ historique_features:
 a_scorer_features:
   type: pandas.ParquetDataset
   filepath: data/04_feature/a_scorer_features.parquet
+
+
+# --- Split (pipeline data_split) ---
+
+train:
+  type: pandas.ParquetDataset
+  filepath: data/05_model_input/train.parquet
+
+val:
+  type: pandas.ParquetDataset
+  filepath: data/05_model_input/val.parquet
+
+test:
+  type: pandas.ParquetDataset
+  filepath: data/05_model_input/test.parquet
