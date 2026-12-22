@@ -2,3 +2,15 @@
 #
 # Documentation for this file format can be found in "The Data Catalog"
 # Link: https://docs.kedro.org/en/stable/catalog-data/introduction/#data-catalog
+
+adherents_historique:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/adherents_historique.csv
+
+adherents_a_scorer:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/adherents_a_scorer.csv
+
+visites:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/visites.csv 
